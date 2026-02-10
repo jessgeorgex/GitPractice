@@ -4,3 +4,15 @@ format: docx
 ```{r}
 print("Hello")
 ```
+# Introduction
+
+```{r}
+
+```
+
+# Setup 
+start the first coding block:
+
+```{r}
+# adding comments to code blocks can act as a reminder of what the code block does
+```
